@@ -1,7 +1,7 @@
 # Catalog readiness
 
 Fill each executable procedure's placeholders and follow its topic's bench
-prerequisites. The complete catalog uses Equipment 0.25 for SPI target mode.
+prerequisites. The complete catalog uses Equipment 0.26 for tethered Quartus programming.
 See the [copy-out instructions](reference_tests.md) for fixture setup and
 helper files.
 
@@ -21,7 +21,8 @@ helper files.
 - [SPI](../digital/spi/README.md) covers controller transfers and a two-adapter
   target response. Target mode requires Equipment 0.25 or later.
 - [JTAG](../digital/jtag/README.md) covers Vivado and Quartus inventory and
-  scan workflows. Quartus requires Equipment 0.23 or later.
+  scan workflows. Quartus requires Equipment 0.23 or later. The tethered
+  DE10-Lite SDRAM check requires Equipment 0.26 or later.
 - The [offline Ethernet eye-mask check](../digital/ethernet/README.md#offline-eye-mask-reference)
   verifies saved scope captures against a supplied time-domain mask.
 - The [measurement contracts](measurement_contracts.md) describe the evidence

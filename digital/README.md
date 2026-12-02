@@ -18,7 +18,7 @@ Bench-driven blocks include an example configuration.
 
 See the [measurement contracts](../docs/measurement_contracts.md) for evidence requirements.
 
-## Catalog (31 building blocks)
+## Catalog (32 building blocks)
 
 | Topic | Blocks | Folder |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ See the [measurement contracts](../docs/measurement_contracts.md) for evidence r
 | GPIO | 9 | [gpio/](gpio/) |
 | I2C | 2 | [i2c/](i2c/) |
 | SPI | 2 | [spi/](spi/) |
-| JTAG | 2 | [jtag/](jtag/) |
+| JTAG | 3 | [jtag/](jtag/) |
 
 ### Suite examples
 

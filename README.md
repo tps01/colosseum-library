@@ -63,7 +63,7 @@ cannot silently measure the wrong thing.
 | --- | --- |
 | `_template/` | Copy this when adding a new catalog test |
 | `docs/target_apis.md` | Catalog readiness and suite status |
-| `digital/` | 31 atomic blocks (GPIO, buses, clocks, Ethernet, fan/PWM) |
+| `digital/` | 32 atomic blocks (GPIO, buses, clocks, Ethernet, fan/PWM, JTAG) |
 | `rf/` | 26 atomic RF blocks (VNA, SA, pwrmeter, GNSS, trace analysis) |
 | `power/` | 6 atomic blocks (rail, transient, eload) |
 | `host/` | Bench-PC prerequisites and telemetry |
@@ -73,7 +73,7 @@ cannot silently measure the wrong thing.
 | `tools/windows/` | PowerShell and batch release download and install helpers |
 | `tools/linux/` | Bash release download and install helpers |
 
-The catalog has 71 executable reference templates. See
+The catalog has 72 executable reference templates. See
 [catalog readiness](docs/target_apis.md) and each topic for plugin and fixture requirements.
 
 Bench-driven topics provide a `config.toml.example`,
