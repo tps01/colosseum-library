@@ -16,7 +16,15 @@ selects CC mode, and verifies actual current before accepting the DMM rail resul
 
 ## Bench hookup and prerequisites
 
-Plugins: Equipment + Shared. Connect PSU to the DUT input and eload across the output under test, sharing the intended power return/sense reference. Define source current budget, CC mode, compliance/power ratings, target current and settling. The loaded-rail block measures an independent DMM at DUT OUT (HI) and output return (LO), not PSU readback. Fill separate supply_v (input) and min_voltage_v (output), source current limit, source timeout/tolerance, DUT startup allowance and load settling. It starts with supply off/load disengaged, selects CC mode, waits for source voltage, then measures after loading. Finally it disengages the load and disables the source, including after setup/acquisition failure. The monotonic-ramp procedure remains a design and must compare measured current samples rather than only commanded values.
+Plugins: Equipment + Shared. Connect PSU to the DUT input and eload across the output under test, sharing the intended power return/sense reference. Define source current budget, CC mode, compliance/power ratings, target current and settling. The loaded-rail block measures an independent DMM at DUT OUT (HI) and output return (LO), not PSU readback. Fill separate supply_v (input) and min_voltage_v (output), source current limit, source timeout/tolerance, DUT startup allowance and load settling. It starts with supply off/load disengaged, selects CC mode, waits for source voltage, then measures after loading. Finally it disengages the load and disables the source, including after setup/acquisition failure.
+
+The executable [monotonic-ramp reference](test_current_monotonic_ramp.py) uses the
+[bench config example](config.toml.example) and a two-channel oscilloscope.
+Measure DUT rail voltage on the first channel and a calibrated independent current
+monitor on the second. Set the monitor sensitivity and zero offset in `SETTINGS`.
+Trigger on the ramp and capture both settled endpoints with enough samples to
+resolve the transition. The procedure checks endpoint coverage, current reversals,
+and minimum rail voltage.
 
 ## Reference setup
 
