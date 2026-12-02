@@ -3,7 +3,8 @@
 jtag_id = 1
 driver = "quartus"
 quartus_path = "FILL_IN_HERE"
-target = "FILL_IN_HERE"
+# Omit target when exactly one local cable is visible. Remote cables require the exact name.
+# target = "FILL_IN_HERE"
 # device = "@2"
 # ir_bits = 10
 # cfgmem_parts = ["FILL_IN_HERE"]
