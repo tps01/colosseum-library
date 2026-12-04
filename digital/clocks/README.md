@@ -13,7 +13,15 @@ Probe/SMA on clock output; REF for alignment scripts.
 
 ## Bench hookup and prerequisites
 
-Plugins: Equipment; Shared for promoted generic-bound procedures. Counter IN -> DUT CLK_OUT, return -> compatible signal return; configure impedance/coupling/trigger for the actual clock. Power and enable the DUT clock beforehand and establish any required frequency reference. The executable counter block reads a running clock; REF/DUT skew, jitter and Allan procedures remain designs and need their stated reference/statistical capabilities.
+Install Equipment and Shared. For the frequency procedure, connect counter IN
+to DUT CLK_OUT and use a compatible signal return. Power and enable the clock,
+configure impedance, coupling and trigger, and establish any required
+frequency reference.
+
+Alignment skew, RMS jitter and Allan deviation are runnable scope-based
+reference templates once you copy the helpers below and fill in the bench
+settings. Qualify channel deskew for alignment, scope timebase, bandwidth and
+noise for jitter, and a stable reference clock for Allan deviation.
 
 ## Reference setup
 
