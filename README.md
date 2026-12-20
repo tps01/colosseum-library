@@ -129,8 +129,7 @@ Every catalog script:
 4. Keeps `FILL_IN_HERE` in the committed catalog; wiring goes in `# SETUP:`
    comments.
 
-Suites compose blocks. A block may retain supporting evidence; a filename is
-not a reason to discard the carrier-presence checks needed to validate IM3.
+Suites compose blocks, and a block may retain supporting prerequisite evidence.
 
 ## Plugin dependencies by domain
 
@@ -142,16 +141,6 @@ See each domain `README.md` and [catalog readiness](docs/target_apis.md).
 - **power** - `colosseum-equipment`, `colosseum-shared`
 - **host** - `colosseum-host`
 - **gui** - `colosseum-gui` (includes web + desktop drivers)
-
-## Library ground rules
-
-- The library does not need CI/CD
-- The library does not need unit tests (catalog scripts are the examples)
-- The library does not need versioning or gitflow, though a simple develop →
-  main mechanism is fine
-- Tests should be portable: autoconfig + correct physical setup should cover
-  most complexity
-- Scripts may use libraries outside Colosseum when necessary
 
 ## Numeric acceptance limits
 
@@ -174,7 +163,3 @@ select a live driver. Each block states whether it owns stimulus or requires
 externally prepared DUT/fixture state. Owned outputs are released in `finally`;
 VNA RF output remains explicitly fixture-owned because no public disable API is
 available. See topic prerequisites and [suite state contracts](suites/README.md).
-
-The historical `scripts/scaffold_catalog.py` was retired because importing or
-running it overwrote corrected procedures with obsolete generated code. Add or
-edit blocks directly from `_template/`; there is no catalog regeneration step.

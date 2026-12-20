@@ -27,5 +27,3 @@ Spectrum analysis uses the fixture's calibrated reference plane and a
 qualified, repeatable acquisition. Keep calibration files, analyzer settings
 and the fixture description with the run. Configured limits apply to the
 reference setup in each topic.
-
-Offline runs used stubbed instruments and synthetic evidence.
